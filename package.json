@@ -1,5 +1,5 @@
 {
-  "name": "manifold-mcp-server",
+  "name": "@iflow-mcp/manifold-mcp-server",
   "version": "0.2.0",
   "description": "Comprehensive MCP server for Manifold Markets providing market creation, trading, liquidity management, and social features",
   "type": "module",
@@ -33,7 +33,7 @@
   ],
   "author": "Barton Rhodes",
   "license": "MIT",
-  "private": false,
+
   "scripts": {
     "clean": "rm -rf build",
     "build": "tsc && chmod +x build/index.js",
